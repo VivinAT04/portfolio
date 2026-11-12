@@ -5,11 +5,21 @@ import roboticsLogo from "../../assets-images/robo_logo.jpeg";
 export default function Voluntary() {
   const voluntaryWorks = [
     {
+      logo: "/logos/sheffield_diz_logo.jpeg",
+      title: "Digital Innovation Zone",
+      role: "DIZ Student Advisor",
+      organisation: "University of Sheffield",
+      date: "September 2026 — Present",
+      description:
+        "Serving as a Student Advisor at the Digital Innovation Zone (DIZ), supporting student engagement, digital innovation initiatives and collaboration between students, academia and industry.",
+    },
+
+    {
       logo: uosLogo,
       title: "PGT Representative",
       role: "Postgraduate Taught Student Representative",
       organisation: "University of Sheffield",
-      date: "September 2025 — Present",
+      date: "September 2025 — September 2026",
       description:
         "Represent postgraduate taught students, communicating student feedback and contributing to discussions aimed at improving the academic and student experience.",
     },
@@ -18,7 +28,7 @@ export default function Voluntary() {
       title: "Code Creators",
       role: "Python Programming Mentor",
       organisation: "Enactus Sheffield Ltd.",
-      date: "November 2025 — Present",
+      date: "November 2025 — September 2026",
       description:
         "Mentor students in Python programming, supporting them with programming fundamentals, problem-solving and practical coding skills.",
     },
