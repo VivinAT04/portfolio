@@ -3,10 +3,22 @@ import uosImg from "../../assets-images/uoss.jpg";
 
 const experiences = [
   {
+    company: "Aberdeenshire Council",
+    role: "IT Application Development Analyst",
+    subtitle: "Customer & Digital Services",
+    date: "November 2026 – Present",
+    image: "/logos/AberdeenshireCouncil.png",
+    imageAlt: "Aberdeenshire Council",
+    imageClass: "object-contain p-2",
+    description:
+      "I work as an IT Application Development Analyst within Customer & Digital Services at Aberdeenshire Council, supporting enterprise application development, robotic process automation (RPA), and digital transformation. My responsibilities include analysing business processes, understanding existing automation workflows, and working with UiPath Studio, Orchestrator, REFramework, and enterprise system integrations to support reliable and efficient public services.",
+  },
+
+  {
     company: "The University of Sheffield",
     role: "Student Ambassador",
     subtitle: "Faculty of Engineering",
-    date: "Sep 2025 – Present",
+    date: "September 2025 – Present",
     image: uosImg,
     imageAlt: "University of Sheffield Student Ambassador",
     imageClass: "object-cover",
@@ -17,7 +29,7 @@ const experiences = [
     company: "TiiQu",
     role: "Volunteer API Engineer",
     subtitle: "AI-powered Truth Library for Environmental Research",
-    date: "Apr 2026 – Present",
+    date: "April 2026 – September 2026",
     image: "/logos/TIIQU.jpg",
     imageAlt: "TiiQu",
     imageClass: "object-contain p-2",
@@ -28,7 +40,7 @@ const experiences = [
     company: "Apache Airflow",
     role: "Open Source Contributor",
     subtitle: null,
-    date: "Jan 2026 – Present",
+    date: "January 2026 – Present",
     image: "/logos/app.jpg",
     imageAlt: "Apache Airflow",
     imageClass: "object-contain p-2",
@@ -39,7 +51,7 @@ const experiences = [
     company: "National Institute of Technology Calicut",
     role: "Software Engineering Intern & Team Lead",
     subtitle: "UAS Technologies",
-    date: "May 2024 – Jul 2024",
+    date: "May 2024 – July 2024",
     image: "/logos/NITCC.jpeg",
     imageAlt: "National Institute of Technology Calicut",
     imageClass: "object-contain p-2",
@@ -82,7 +94,7 @@ export default function Experience() {
       ====================================================== */
       if (desktopDotRef.current) {
         const startY = 410;
-        const endY = 2065;
+        const endY = 2625;
 
         const y = startY + progress * (endY - startY);
 
@@ -451,7 +463,7 @@ export default function Experience() {
           hidden
           lg:block
           relative
-          h-[2380px]
+          h-[2940px]
         "
       >
         {/* FULL TIMELINE LINE */}
@@ -497,7 +509,50 @@ export default function Experience() {
           }}
         />
 
-        {/* =====================================================
+        
+        {/* ABERDEENSHIRE COUNCIL */}
+        <div className="absolute right-[24px] xl:right-[45px] top-[170px] z-20 flex items-center">
+          <p className="mr-[175px] xl:mr-[325px] whitespace-nowrap text-lg xl:text-xl text-gray-500">
+            November 2026 – Present
+          </p>
+          <div className="h-[480px] w-[515px] xl:w-[590px] rounded-[30px] border border-gray-200 bg-white p-9 xl:p-10 shadow-lg">
+            <div className="flex h-full flex-col">
+              <div className="flex items-start gap-7">
+                <div className="h-24 w-24 flex-shrink-0 overflow-hidden rounded-3xl bg-gray-100">
+                  <img
+                    src="/logos/AberdeenshireCouncil.png"
+                    alt="Aberdeenshire Council"
+                    className="h-full w-full object-contain p-2"
+                  />
+                </div>
+                <div>
+                  <h2 className="text-[29px] xl:text-[34px] font-bold leading-tight text-black">
+                    Aberdeenshire Council
+                  </h2>
+                  <p className="mt-2 text-lg font-semibold text-gray-700">
+                    IT Application Development Analyst
+                  </p>
+                  <p className="mt-1 text-base text-gray-500">
+                    Customer &amp; Digital Services
+                  </p>
+                </div>
+              </div>
+              <p className="mt-7 text-[15px] xl:text-[17px] leading-[1.75] text-gray-700 text-justify">
+                I work as an IT Application Development Analyst within Customer &amp;
+                Digital Services at Aberdeenshire Council, supporting enterprise
+                application development, robotic process automation (RPA), and
+                digital transformation. My responsibilities include analysing
+                business processes, understanding existing automation workflows,
+                and working with UiPath Studio, Orchestrator, REFramework, and
+                enterprise system integrations to support reliable and efficient
+                public services.
+              </p>
+            </div>
+          </div>
+          
+        </div>
+
+{/* =====================================================
             1. UNIVERSITY OF SHEFFIELD
         ====================================================== */}
         <div
@@ -507,7 +562,7 @@ export default function Experience() {
             left-[24px]
             xl:left-[45px]
 
-            top-[170px]
+            top-[730px]
 
             z-20
 
@@ -623,7 +678,7 @@ export default function Experience() {
               text-gray-500
             "
           >
-            Sep 2025 – Present
+            September 2025 – Present
           </p>
         </div>
 
@@ -637,7 +692,7 @@ export default function Experience() {
             right-[24px]
             xl:right-[45px]
 
-            top-[730px]
+            top-[1290px]
 
             z-20
 
@@ -658,7 +713,7 @@ export default function Experience() {
               text-gray-500
             "
           >
-            Apr 2026 – Present
+            April 2026 – September 2026
           </p>
 
           <div
@@ -757,7 +812,7 @@ export default function Experience() {
             left-[24px]
             xl:left-[45px]
 
-            top-[1290px]
+            top-[1850px]
 
             z-20
 
@@ -858,7 +913,7 @@ export default function Experience() {
               text-gray-500
             "
           >
-            Jan 2026 – Present
+            January 2026 – Present
           </p>
         </div>
 
@@ -872,7 +927,7 @@ export default function Experience() {
             right-[24px]
             xl:right-[45px]
 
-            top-[1850px]
+            top-[2410px]
 
             z-20
 
@@ -893,7 +948,7 @@ export default function Experience() {
               text-gray-500
             "
           >
-            May 2024 – Jul 2024
+            May 2024 – July 2024
           </p>
 
           <div
