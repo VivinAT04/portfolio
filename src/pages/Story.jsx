@@ -41,7 +41,7 @@ export default function MyStory() {
     },
     {
       label: "Currently based",
-      value: "Sheffield, United Kingdom",
+      value: "Aberdeen, Scotland",
     },
     {
       label: "Education",
