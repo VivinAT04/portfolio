@@ -1641,10 +1641,11 @@ export default function About() {
             </h2>
 
             <p className="text-[21px] leading-[1.9] text-gray-600 mb-10">
-              Learn a little more about my journey—from discovering software
-              development to building backend systems, contributing to open
-              source, conducting AI research, and pursuing my Master's degree in
-              Advanced Computer Science at the University of Sheffield.
+              Learn more about my journey—from software development and backend
+              engineering to open-source contributions and AI research.
+              After completing my MSc in Advanced Computer Science with
+              Distinction at the University of Sheffield, I now work as an IT
+              Application Development Analyst at Aberdeenshire Council.
             </p>
 
             <Link
