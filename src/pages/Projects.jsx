@@ -179,6 +179,32 @@ export default function Projects() {
       ],
     },
 
+
+    {
+      title: "After Four",
+      year: "2026",
+      description:
+        "An interactive data storytelling project developed for The Data Lab's 2027 Data Visualisation Competition. After Four explores Scotland's changing A&E waiting times from 2019 to June 2026 using the Public Health Scotland competition dataset. It combines interactive maps, waiting-time comparisons, longitudinal trends and decomposition analysis. The results are descriptive and external data reconciliation remains pending.",
+      technologies: [
+        "React",
+        "JavaScript",
+        "Data Visualisation",
+        "GeoJSON",
+        "Interactive Maps",
+        "Data Analysis",
+        "Vercel",
+      ],
+      cardImage: "/projects/after-four.png",
+      modalImage: "/projects/after-four.png",
+      cardType: "after-four",
+      links: [
+        {
+          label: "Live Website",
+          url: "https://after-four-scotland.vercel.app",
+        },
+      ],
+    },
+
   ];
 
   const visibleProjects = Array.from(
@@ -379,7 +405,136 @@ export default function Projects() {
             transform: scale(1.06);
           }
 
-          .card-overlay {
+
+
+          .after-four-art {
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            background:
+              radial-gradient(
+                ellipse at 50% 62%,
+                #165058 0%,
+                #102831 34%,
+                #091522 68%
+              );
+            transition: transform 0.5s ease;
+          }
+
+          .after-four-card:hover .after-four-art {
+            transform: scale(1.06);
+          }
+
+          .after-four-clock {
+            position: relative;
+            display: block;
+            width: 72%;
+            max-width: 220px;
+            aspect-ratio: 1;
+            border-radius: 50%;
+            margin-top: 45px;
+
+            background: conic-gradient(
+              #efb65d 0deg,
+              #efb65d 120deg,
+              #34545b 120deg,
+              #34545b 360deg
+            );
+
+            box-shadow:
+              0 0 45px rgba(26, 155, 151, 0.2),
+              0 0 65px rgba(0, 0, 0, 0.35);
+          }
+
+          .after-four-clock::before {
+            content: "";
+            position: absolute;
+            inset: 4px;
+            border-radius: 50%;
+            background:
+              radial-gradient(
+                circle,
+                #17333d,
+                #091522 85%
+              );
+          }
+
+          .after-four-clock::after {
+            content: "";
+            position: absolute;
+            inset: 14px;
+            border-radius: 50%;
+
+            background: repeating-conic-gradient(
+              from 0deg,
+              #b7c9cc 0deg 1.8deg,
+              transparent 1.8deg 30deg
+            );
+
+            -webkit-mask: radial-gradient(
+              transparent 87%, black 88%
+            );
+            mask: radial-gradient(
+              transparent 87%, black 88%
+            );
+          }
+
+          .after-four-minute,
+          .after-four-hour {
+            position: absolute;
+            bottom: 50%;
+            left: 50%;
+            border-radius: 10px;
+            transform-origin: center bottom;
+            z-index: 2;
+          }
+
+          .after-four-minute {
+            width: 3px;
+            height: 36%;
+            background: #e5eeec;
+            transform: translateX(-50%);
+          }
+
+          .after-four-hour {
+            width: 5px;
+            height: 27%;
+            background: #efb65d;
+            transform: translateX(-50%) rotate(120deg);
+          }
+
+          .after-four-center {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: #efb65d;
+            transform: translate(-50%, -50%);
+            z-index: 3;
+            box-shadow: 0 0 12px #efb65d;
+          }
+
+.project-card.after-four-card {
+            background: #091522;
+          }
+
+          .project-card.after-four-card img {
+            object-fit: cover;
+            object-position: right center;
+          }
+
+          .project-card.after-four-card .card-overlay {
+            background: linear-gradient(
+              180deg,
+              rgba(0, 0, 0, 0.65),
+              transparent 45%
+            );
+          }
+
+.card-overlay {
             position: absolute;
             inset: 0;
 
@@ -1394,6 +1549,10 @@ export default function Projects() {
                     cardClass += " zivora-card";
                   }
 
+                  if (project.cardType === "after-four") {
+                    cardClass += " after-four-card";
+                  }
+
                   if (project.cardType === "appa") {
                     cardClass += " appa-card";
                   }
@@ -1415,10 +1574,20 @@ export default function Projects() {
                       }
                       type="button"
                     >
-                      <img
-                        src={project.cardImage}
-                        alt={project.title}
-                      />
+                      {project.cardType === "after-four" ? (
+                        <span className="after-four-art" aria-hidden="true">
+                          <span className="after-four-clock">
+                            <span className="after-four-minute" />
+                            <span className="after-four-hour" />
+                            <span className="after-four-center" />
+                          </span>
+                        </span>
+                      ) : (
+                        <img
+                          src={project.cardImage}
+                          alt={project.title}
+                        />
+                      )}
 
                       <div className="card-overlay" />
 

@@ -1,0 +1,7 @@
+OSDR artwork: NASA
+https://science.nasa.gov/biological-physical/data/
+
+MNE-Python logo: MNE-Python Contributors
+License: CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/mne-tools/mne-python/tree/main/logo
