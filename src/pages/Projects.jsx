@@ -22,6 +22,25 @@ export default function Projects() {
 
   const projects = [
     {
+      title: "Velavaa Shanmugaa",
+      year: "2026",
+      description:
+        "I built a bilingual storefront for Velavaa Shanmugaa, a sambrani brand from Dindigul. As visitors scroll, a 3D animation follows the resin from raw ingredients to a lit incense cup. Customers can explore the collection in English or Tamil, compare pack sizes and order through WhatsApp.",
+      technologies: ["JavaScript", "Three.js", "GSAP", "Lenis", "Sanity", "Vite"],
+      cardImage:
+        "https://cdn.sanity.io/images/nfa7lm67/production/532ceb7c404a57e7e8916995104c97a073a7de6e-1312x1199.jpg?w=840&fit=max&auto=format&q=82",
+      modalImage:
+        "https://cdn.sanity.io/images/nfa7lm67/production/142e8cef53fa08435752cf05fb443f1b38198095-1536x1024.jpg?w=1200&fit=max&auto=format&q=82",
+      cardType: "image",
+      links: [
+        {
+          label: "Live Website",
+          url: "https://velavaashanmugaa.com",
+        },
+      ],
+    },
+
+    {
       title: "BCI Wheelchair",
       year: "2026",
       description:
