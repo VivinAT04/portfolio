@@ -208,8 +208,7 @@ export default function About() {
                     mb-5 md:mb-8
                   "
                 >
-                  I'm a postgraduate at the University of Sheffield, United
-                  Kingdom.
+                  I'm an IT Application Development Analyst at Aberdeenshire Council.
                 </p>
 
                 <p
@@ -220,10 +219,10 @@ export default function About() {
                     max-w-[500px]
                   "
                 >
-                  Since 2021, I've enjoyed turning complex problems into simple,
-                  elegant software solutions. When I'm not developing something,
-                  you'll find me exploring my cooking skills, reading books, or
-                  working out in the gym.
+                  I earned my MSc in Advanced Computer Science with Distinction
+                  from the University of Sheffield. I now build software and
+                  automate everyday tasks for council teams. Outside work,
+                  you'll find me trying new recipes, reading or at the gym.
                 </p>
               </div>
 
@@ -983,9 +982,7 @@ export default function About() {
               >
                 My work has been recognised through research publications,
                 international websites, university representation, and selected
-                student features. These milestones reflect my journey as a
-                software engineer, researcher, and MSc Advanced Computer Science
-                student.
+                student features.
               </p>
 
               <Link
@@ -1164,9 +1161,7 @@ export default function About() {
             >
               My work has been recognised through research publications,
               international websites, university representation, and selected
-              student features. These milestones reflect my journey as a
-              software engineer, researcher, and MSc Advanced Computer Science
-              student.
+              student features.
             </p>
 
             <Link
